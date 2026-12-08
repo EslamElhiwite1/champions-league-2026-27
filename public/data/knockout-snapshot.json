@@ -7,8 +7,8 @@
   "ingestionStatus": "ok",
   "statusMessage": "تمت مزامنة 144 مباراة في دوري أبطال أوروبا 2026/27. مواجهات دور الـ16 حتى النهائي لا تزال بانتظار القرعة والتأهل.",
   "sourceName": "football-data.org",
-  "sourceLastUpdatedUtc": "2026-12-08T00:20:29.000Z",
-  "ingestedAtUtc": "2026-12-08T17:27:07.276Z",
+  "sourceLastUpdatedUtc": "2026-12-08T19:24:59.000Z",
+  "ingestedAtUtc": "2026-12-08T19:25:53.962Z",
   "ties": [
     {
       "tieId": "R16-1",
@@ -5468,7 +5468,7 @@
       "isSingleMatch": true,
       "isKnockoutBracketStage": false,
       "utcDate": "2026-12-08T17:45:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "homeTeam": {
         "id": 94,
         "name": "Villarreal CF",
@@ -5490,12 +5490,21 @@
       "venue": null,
       "score": {
         "duration": "REGULAR",
-        "openPlay": null,
-        "halfTime": null,
-        "regularTime": null,
+        "openPlay": {
+          "home": 3,
+          "away": 2
+        },
+        "halfTime": {
+          "home": 2,
+          "away": 1
+        },
+        "regularTime": {
+          "home": 3,
+          "away": 2
+        },
         "extraTime": null,
         "penalties": null,
-        "winnerSide": null,
+        "winnerSide": "HOME_TEAM",
         "isScoreAmbiguous": false
       },
       "resolutionNote": null,
@@ -5512,7 +5521,7 @@
       "isSingleMatch": true,
       "isKnockoutBracketStage": false,
       "utcDate": "2026-12-08T17:45:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "homeTeam": {
         "id": 5720,
         "name": "Viking FK",
@@ -5534,12 +5543,21 @@
       "venue": null,
       "score": {
         "duration": "REGULAR",
-        "openPlay": null,
-        "halfTime": null,
-        "regularTime": null,
+        "openPlay": {
+          "home": 2,
+          "away": 1
+        },
+        "halfTime": {
+          "home": 2,
+          "away": 1
+        },
+        "regularTime": {
+          "home": 2,
+          "away": 1
+        },
         "extraTime": null,
         "penalties": null,
-        "winnerSide": null,
+        "winnerSide": "HOME_TEAM",
         "isScoreAmbiguous": false
       },
       "resolutionNote": null,
