@@ -7,8 +7,8 @@
   "ingestionStatus": "ok",
   "statusMessage": "تمت مزامنة 144 مباراة في دوري أبطال أوروبا 2026/27. مواجهات دور الـ16 حتى النهائي لا تزال بانتظار القرعة والتأهل.",
   "sourceName": "football-data.org",
-  "sourceLastUpdatedUtc": "2026-12-08T19:24:59.000Z",
-  "ingestedAtUtc": "2026-12-08T19:25:53.962Z",
+  "sourceLastUpdatedUtc": "2026-12-08T21:11:39.000Z",
+  "ingestedAtUtc": "2026-12-08T21:12:17.414Z",
   "ties": [
     {
       "tieId": "R16-1",
@@ -5468,7 +5468,7 @@
       "isSingleMatch": true,
       "isKnockoutBracketStage": false,
       "utcDate": "2026-12-08T17:45:00Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "homeTeam": {
         "id": 94,
         "name": "Villarreal CF",
@@ -5491,7 +5491,7 @@
       "score": {
         "duration": "REGULAR",
         "openPlay": {
-          "home": 3,
+          "home": 4,
           "away": 2
         },
         "halfTime": {
@@ -5499,7 +5499,7 @@
           "away": 1
         },
         "regularTime": {
-          "home": 3,
+          "home": 4,
           "away": 2
         },
         "extraTime": null,
@@ -5521,7 +5521,7 @@
       "isSingleMatch": true,
       "isKnockoutBracketStage": false,
       "utcDate": "2026-12-08T17:45:00Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "homeTeam": {
         "id": 5720,
         "name": "Viking FK",
@@ -5544,16 +5544,16 @@
       "score": {
         "duration": "REGULAR",
         "openPlay": {
-          "home": 2,
-          "away": 1
+          "home": 3,
+          "away": 2
         },
         "halfTime": {
           "home": 2,
           "away": 1
         },
         "regularTime": {
-          "home": 2,
-          "away": 1
+          "home": 3,
+          "away": 2
         },
         "extraTime": null,
         "penalties": null,
@@ -5574,7 +5574,7 @@
       "isSingleMatch": true,
       "isKnockoutBracketStage": false,
       "utcDate": "2026-12-08T20:00:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "homeTeam": {
         "id": 81,
         "name": "FC Barcelona",
@@ -5596,12 +5596,21 @@
       "venue": null,
       "score": {
         "duration": "REGULAR",
-        "openPlay": null,
-        "halfTime": null,
-        "regularTime": null,
+        "openPlay": {
+          "home": 1,
+          "away": 0
+        },
+        "halfTime": {
+          "home": 1,
+          "away": 0
+        },
+        "regularTime": {
+          "home": 1,
+          "away": 0
+        },
         "extraTime": null,
         "penalties": null,
-        "winnerSide": null,
+        "winnerSide": "HOME_TEAM",
         "isScoreAmbiguous": false
       },
       "resolutionNote": null,
@@ -5618,7 +5627,7 @@
       "isSingleMatch": true,
       "isKnockoutBracketStage": false,
       "utcDate": "2026-12-08T20:00:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "homeTeam": {
         "id": 58,
         "name": "Aston Villa FC",
@@ -5640,12 +5649,21 @@
       "venue": null,
       "score": {
         "duration": "REGULAR",
-        "openPlay": null,
-        "halfTime": null,
-        "regularTime": null,
+        "openPlay": {
+          "home": 1,
+          "away": 0
+        },
+        "halfTime": {
+          "home": 1,
+          "away": 0
+        },
+        "regularTime": {
+          "home": 1,
+          "away": 0
+        },
         "extraTime": null,
         "penalties": null,
-        "winnerSide": null,
+        "winnerSide": "HOME_TEAM",
         "isScoreAmbiguous": false
       },
       "resolutionNote": null,
@@ -5662,7 +5680,7 @@
       "isSingleMatch": true,
       "isKnockoutBracketStage": false,
       "utcDate": "2026-12-08T20:00:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "homeTeam": {
         "id": 5,
         "name": "FC Bayern München",
@@ -5684,12 +5702,21 @@
       "venue": null,
       "score": {
         "duration": "REGULAR",
-        "openPlay": null,
-        "halfTime": null,
-        "regularTime": null,
+        "openPlay": {
+          "home": 1,
+          "away": 3
+        },
+        "halfTime": {
+          "home": 1,
+          "away": 3
+        },
+        "regularTime": {
+          "home": 1,
+          "away": 3
+        },
         "extraTime": null,
         "penalties": null,
-        "winnerSide": null,
+        "winnerSide": "AWAY_TEAM",
         "isScoreAmbiguous": false
       },
       "resolutionNote": null,
@@ -5706,7 +5733,7 @@
       "isSingleMatch": true,
       "isKnockoutBracketStage": false,
       "utcDate": "2026-12-08T20:00:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "homeTeam": {
         "id": 113,
         "name": "SSC Napoli",
@@ -5728,12 +5755,21 @@
       "venue": null,
       "score": {
         "duration": "REGULAR",
-        "openPlay": null,
-        "halfTime": null,
-        "regularTime": null,
+        "openPlay": {
+          "home": 1,
+          "away": 1
+        },
+        "halfTime": {
+          "home": 1,
+          "away": 1
+        },
+        "regularTime": {
+          "home": 1,
+          "away": 1
+        },
         "extraTime": null,
         "penalties": null,
-        "winnerSide": null,
+        "winnerSide": "DRAW",
         "isScoreAmbiguous": false
       },
       "resolutionNote": null,
@@ -5750,7 +5786,7 @@
       "isSingleMatch": true,
       "isKnockoutBracketStage": false,
       "utcDate": "2026-12-08T20:00:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "homeTeam": {
         "id": 100,
         "name": "AS Roma",
@@ -5772,12 +5808,21 @@
       "venue": null,
       "score": {
         "duration": "REGULAR",
-        "openPlay": null,
-        "halfTime": null,
-        "regularTime": null,
+        "openPlay": {
+          "home": 0,
+          "away": 0
+        },
+        "halfTime": {
+          "home": 0,
+          "away": 0
+        },
+        "regularTime": {
+          "home": 0,
+          "away": 0
+        },
         "extraTime": null,
         "penalties": null,
-        "winnerSide": null,
+        "winnerSide": "DRAW",
         "isScoreAmbiguous": false
       },
       "resolutionNote": null,
@@ -5794,7 +5839,7 @@
       "isSingleMatch": true,
       "isKnockoutBracketStage": false,
       "utcDate": "2026-12-08T20:00:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "homeTeam": {
         "id": 66,
         "name": "Manchester United FC",
@@ -5816,12 +5861,21 @@
       "venue": null,
       "score": {
         "duration": "REGULAR",
-        "openPlay": null,
-        "halfTime": null,
-        "regularTime": null,
+        "openPlay": {
+          "home": 1,
+          "away": 0
+        },
+        "halfTime": {
+          "home": 1,
+          "away": 0
+        },
+        "regularTime": {
+          "home": 1,
+          "away": 0
+        },
         "extraTime": null,
         "penalties": null,
-        "winnerSide": null,
+        "winnerSide": "HOME_TEAM",
         "isScoreAmbiguous": false
       },
       "resolutionNote": null,
@@ -5838,7 +5892,7 @@
       "isSingleMatch": true,
       "isKnockoutBracketStage": false,
       "utcDate": "2026-12-08T20:00:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "homeTeam": {
         "id": 1899,
         "name": "PAE AEK",
@@ -5860,12 +5914,21 @@
       "venue": null,
       "score": {
         "duration": "REGULAR",
-        "openPlay": null,
-        "halfTime": null,
-        "regularTime": null,
+        "openPlay": {
+          "home": 1,
+          "away": 1
+        },
+        "halfTime": {
+          "home": 1,
+          "away": 1
+        },
+        "regularTime": {
+          "home": 1,
+          "away": 1
+        },
         "extraTime": null,
         "penalties": null,
-        "winnerSide": null,
+        "winnerSide": "DRAW",
         "isScoreAmbiguous": false
       },
       "resolutionNote": null,
