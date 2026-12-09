@@ -7,8 +7,8 @@
   "ingestionStatus": "ok",
   "statusMessage": "تمت مزامنة 144 مباراة في دوري أبطال أوروبا 2026/27. مواجهات دور الـ16 حتى النهائي لا تزال بانتظار القرعة والتأهل.",
   "sourceName": "football-data.org",
-  "sourceLastUpdatedUtc": "2026-12-09T18:32:10.000Z",
-  "ingestedAtUtc": "2026-12-09T18:33:02.198Z",
+  "sourceLastUpdatedUtc": "2026-12-09T20:37:31.000Z",
+  "ingestedAtUtc": "2026-12-09T20:38:36.991Z",
   "ties": [
     {
       "tieId": "R16-1",
@@ -5945,7 +5945,7 @@
       "isSingleMatch": true,
       "isKnockoutBracketStage": false,
       "utcDate": "2026-12-09T17:45:00Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "homeTeam": {
         "id": 90,
         "name": "Real Betis Balompié",
@@ -5971,7 +5971,10 @@
           "home": 0,
           "away": 0
         },
-        "halfTime": null,
+        "halfTime": {
+          "home": 0,
+          "away": 0
+        },
         "regularTime": {
           "home": 0,
           "away": 0
@@ -5995,7 +5998,7 @@
       "isSingleMatch": true,
       "isKnockoutBracketStage": false,
       "utcDate": "2026-12-09T17:45:00Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "homeTeam": {
         "id": 7509,
         "name": "ŠK Slovan Bratislava",
@@ -6019,12 +6022,15 @@
         "duration": "REGULAR",
         "openPlay": {
           "home": 0,
-          "away": 1
+          "away": 3
         },
-        "halfTime": null,
-        "regularTime": {
+        "halfTime": {
           "home": 0,
           "away": 1
+        },
+        "regularTime": {
+          "home": 0,
+          "away": 3
         },
         "extraTime": null,
         "penalties": null,
@@ -6045,7 +6051,7 @@
       "isSingleMatch": true,
       "isKnockoutBracketStage": false,
       "utcDate": "2026-12-09T20:00:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "homeTeam": {
         "id": 57,
         "name": "Arsenal FC",
@@ -6067,12 +6073,18 @@
       "venue": null,
       "score": {
         "duration": "REGULAR",
-        "openPlay": null,
+        "openPlay": {
+          "home": 1,
+          "away": 3
+        },
         "halfTime": null,
-        "regularTime": null,
+        "regularTime": {
+          "home": 1,
+          "away": 3
+        },
         "extraTime": null,
         "penalties": null,
-        "winnerSide": null,
+        "winnerSide": "AWAY_TEAM",
         "isScoreAmbiguous": false
       },
       "resolutionNote": null,
@@ -6089,7 +6101,7 @@
       "isSingleMatch": true,
       "isKnockoutBracketStage": false,
       "utcDate": "2026-12-09T20:00:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "homeTeam": {
         "id": 4,
         "name": "Borussia Dortmund",
@@ -6111,12 +6123,18 @@
       "venue": null,
       "score": {
         "duration": "REGULAR",
-        "openPlay": null,
+        "openPlay": {
+          "home": 0,
+          "away": 0
+        },
         "halfTime": null,
-        "regularTime": null,
+        "regularTime": {
+          "home": 0,
+          "away": 0
+        },
         "extraTime": null,
         "penalties": null,
-        "winnerSide": null,
+        "winnerSide": "DRAW",
         "isScoreAmbiguous": false
       },
       "resolutionNote": null,
@@ -6133,7 +6151,7 @@
       "isSingleMatch": true,
       "isKnockoutBracketStage": false,
       "utcDate": "2026-12-09T20:00:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "homeTeam": {
         "id": 674,
         "name": "PSV",
@@ -6155,12 +6173,18 @@
       "venue": null,
       "score": {
         "duration": "REGULAR",
-        "openPlay": null,
+        "openPlay": {
+          "home": 0,
+          "away": 1
+        },
         "halfTime": null,
-        "regularTime": null,
+        "regularTime": {
+          "home": 0,
+          "away": 1
+        },
         "extraTime": null,
         "penalties": null,
-        "winnerSide": null,
+        "winnerSide": "AWAY_TEAM",
         "isScoreAmbiguous": false
       },
       "resolutionNote": null,
@@ -6177,7 +6201,7 @@
       "isSingleMatch": true,
       "isKnockoutBracketStage": false,
       "utcDate": "2026-12-09T20:00:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "homeTeam": {
         "id": 64,
         "name": "Liverpool FC",
@@ -6199,12 +6223,18 @@
       "venue": null,
       "score": {
         "duration": "REGULAR",
-        "openPlay": null,
+        "openPlay": {
+          "home": 0,
+          "away": 0
+        },
         "halfTime": null,
-        "regularTime": null,
+        "regularTime": {
+          "home": 0,
+          "away": 0
+        },
         "extraTime": null,
         "penalties": null,
-        "winnerSide": null,
+        "winnerSide": "DRAW",
         "isScoreAmbiguous": false
       },
       "resolutionNote": null,
@@ -6221,7 +6251,7 @@
       "isSingleMatch": true,
       "isKnockoutBracketStage": false,
       "utcDate": "2026-12-09T20:00:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "homeTeam": {
         "id": 546,
         "name": "Racing Club de Lens",
@@ -6243,12 +6273,18 @@
       "venue": null,
       "score": {
         "duration": "REGULAR",
-        "openPlay": null,
+        "openPlay": {
+          "home": 1,
+          "away": 0
+        },
         "halfTime": null,
-        "regularTime": null,
+        "regularTime": {
+          "home": 1,
+          "away": 0
+        },
         "extraTime": null,
         "penalties": null,
-        "winnerSide": null,
+        "winnerSide": "HOME_TEAM",
         "isScoreAmbiguous": false
       },
       "resolutionNote": null,
@@ -6265,7 +6301,7 @@
       "isSingleMatch": true,
       "isKnockoutBracketStage": false,
       "utcDate": "2026-12-09T20:00:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "homeTeam": {
         "id": 2016,
         "name": "LASK Linz",
@@ -6287,12 +6323,18 @@
       "venue": null,
       "score": {
         "duration": "REGULAR",
-        "openPlay": null,
+        "openPlay": {
+          "home": 0,
+          "away": 1
+        },
         "halfTime": null,
-        "regularTime": null,
+        "regularTime": {
+          "home": 0,
+          "away": 1
+        },
         "extraTime": null,
         "penalties": null,
-        "winnerSide": null,
+        "winnerSide": "AWAY_TEAM",
         "isScoreAmbiguous": false
       },
       "resolutionNote": null,
@@ -6309,7 +6351,7 @@
       "isSingleMatch": true,
       "isKnockoutBracketStage": false,
       "utcDate": "2026-12-09T20:00:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "homeTeam": {
         "id": 10,
         "name": "VfB Stuttgart",
@@ -6331,12 +6373,18 @@
       "venue": null,
       "score": {
         "duration": "REGULAR",
-        "openPlay": null,
+        "openPlay": {
+          "home": 0,
+          "away": 1
+        },
         "halfTime": null,
-        "regularTime": null,
+        "regularTime": {
+          "home": 0,
+          "away": 1
+        },
         "extraTime": null,
         "penalties": null,
-        "winnerSide": null,
+        "winnerSide": "AWAY_TEAM",
         "isScoreAmbiguous": false
       },
       "resolutionNote": null,
