@@ -7,8 +7,8 @@
   "ingestionStatus": "ok",
   "statusMessage": "تمت مزامنة 144 مباراة في دوري أبطال أوروبا 2026/27. مواجهات دور الـ16 حتى النهائي لا تزال بانتظار القرعة والتأهل.",
   "sourceName": "football-data.org",
-  "sourceLastUpdatedUtc": "2026-12-13T00:20:32.000Z",
-  "ingestedAtUtc": "2026-12-13T23:21:55.556Z",
+  "sourceLastUpdatedUtc": "2026-12-14T00:20:58.000Z",
+  "ingestedAtUtc": "2026-12-14T02:09:04.344Z",
   "ties": [
     {
       "tieId": "R16-1",
